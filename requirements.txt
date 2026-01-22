@@ -1,0 +1,33 @@
+# ============================================================================
+# Tesla Optimus Reddit Metaphor Analysis - Python Dependencies
+# ============================================================================
+
+# Google Cloud Platform - Required for Vertex AI batch processing
+google-cloud-storage>=2.10.0
+google-cloud-aiplatform>=1.40.0
+
+# Configuration Management
+PyYAML>=6.0.1
+
+# Data Processing (Optional - for analysis beyond the scripts)
+# Uncomment if you need pandas/numpy for additional data analysis
+# pandas>=2.1.0
+# numpy>=1.24.0
+
+# Excel Export (Optional)
+# Uncomment if you want to export to Excel format
+# openpyxl>=3.1.0
+
+# ============================================================================
+# Installation Instructions:
+# ============================================================================
+# 1. Create virtual environment (recommended):
+#    python -m venv venv
+#    source venv/bin/activate  # On Windows: venv\Scripts\activate
+#
+# 2. Install dependencies:
+#    pip install -r requirements.txt
+#
+# 3. Verify installation:
+#    python -c "import google.cloud.aiplatform; import yaml; print('✓ All dependencies installed')"
+# ============================================================================

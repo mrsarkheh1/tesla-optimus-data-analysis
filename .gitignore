@@ -1,0 +1,112 @@
+# ============================================================================
+# CREDENTIALS & SECRETS (NEVER COMMIT THESE!)
+# ============================================================================
+config.yaml
+*.json
+*.key
+.env
+.env.local
+credentials/
+secrets/
+service-account-*.json
+gcloud-key.json
+
+# ============================================================================
+# DATA FILES (Too large for Git / Contains PII)
+# ============================================================================
+# Large CSV files
+*.csv
+!sample_outputs/*.csv
+
+# JSONL batch processing files
+*.jsonl
+
+# Excel files
+*.xlsx
+
+# Batch job info files
+batch_job_info.txt
+batch_job_complete.txt
+
+# ============================================================================
+# PYTHON
+# ============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# ============================================================================
+# OPERATING SYSTEM
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ============================================================================
+# LOGS & TEMPORARY FILES
+# ============================================================================
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+
+# ============================================================================
+# GOOGLE CLOUD
+# ============================================================================
+.gcloud/
+.gsutil/
+
+# ============================================================================
+# ALLOW THESE SAMPLE FILES
+# ============================================================================
+!sample_outputs/
+!config.example.yaml
+!README.md
+!METHODOLOGY.md
+!LICENSE

@@ -1,0 +1,33 @@
+# CITATION.cff - Citation File Format for GitHub
+# This file helps others cite your work properly
+
+cff-version: 1.2.0
+message: "If you use this dataset or methodology, please cite it as below."
+title: "Tesla Optimus Reddit Metaphor Analysis: Applying Metaphor Hacking Methodology to Home AI"
+version: 1.0.0
+date-released: 2026-01-22
+authors:
+  - family-names: "Sarkheh"
+    given-names: "Mohammad Reza"
+    email: "me@mrsarkheh.com - msark058@uottawa.ca"
+repository-code: "https://github.com/mrsarkheh1/reddit_comments_analysis"
+keywords:
+  - metaphor analysis
+  - human-computer interaction
+  - HCI
+  - artificial intelligence
+  - Tesla Optimus
+  - Reddit
+  - qualitative analysis
+  - machine learning
+  - social computing
+  - robotics
+license: MIT
+preferred-citation:
+  type: dataset
+  title: "Tesla Optimus Reddit Metaphor Analysis: Applying Metaphor Hacking Methodology to Home AI"
+  authors:
+    - family-names: "Sarkheh"
+      given-names: "Mohammad Reza"
+  year: 2026
+  url: "https://github.com/mrsarkheh1/reddit_comments_analysis"

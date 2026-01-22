@@ -1,0 +1,8 @@
+row_number,metaphor_category,specific_phrase,context_quote,implied_role,sentiment,type,subreddit,title,text,author,score,url
+42,Social/Emotional,robot companion,"I can't wait to have my robot companion help around the house",Peer-level companionship,Positive,post,teslamotors,Excited for Optimus,I can't wait to have my robot companion help around the house,user123,145,https://old.reddit.com/r/teslamotors/example1
+103,Service/Labor,robot butler,"Having a robot butler would make life so much easier",Domestic servant,Positive,comment,futurology,Comment on: Future of home robotics,Having a robot butler would make life so much easier,tech_fan_99,67,https://old.reddit.com/r/futurology/example2
+287,Control/Power,robot overlords,"Welcome to the age of our robot overlords",Autonomous authority figure,Negative,comment,technology,Comment on: AI advancement concerns,Welcome to the age of our robot overlords,skeptic_user,234,https://old.reddit.com/r/technology/example3
+512,Biological/Animate,treat it like a pet,"I'd probably treat it like a pet honestly",Domesticated animal,Neutral,comment,robotics,Comment on: How would you interact with Optimus?,I'd probably treat it like a pet honestly,robo_enthusiast,45,https://old.reddit.com/r/robotics/example4
+891,Social/Emotional,robot friend,"It'd be nice to have a robot friend when I'm lonely",Emotional support companion,Positive,post,teslamotors,Thoughts on Optimus companionship,It'd be nice to have a robot friend when I'm lonely,lonely_user,89,https://old.reddit.com/r/teslamotors/example5
+
+Note: These are representative examples. Actual data contains full post text and additional metadata fields.
